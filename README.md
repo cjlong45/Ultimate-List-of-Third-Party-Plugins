@@ -95,6 +95,16 @@ code
 
 ## 🎨 Third-Party Plugin Repositories
 
+### **AngelFin**
+
+**Repository URL:** https://chiappone.github.io/angelfin-plugin/manifest.json
+
+- **Plugin:** [AngelFin](https://github.com/chiappone/angelfin-plugin) mutes dialogue or skips scenes using timestamped filters without modifying media files. Playback has primarily been tested with Moonfin and varies by client.
+- **Compatibility:** Current release targets Jellyfin 12.4.
+- **Links:** [Plugin website](https://angelfin.app) · [Community guides](https://angelfin.media)
+
+---
+
 ### **Intro Skipper** ⭐
 https://intro-skipper.org/manifest.json
 
