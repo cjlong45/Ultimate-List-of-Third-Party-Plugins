@@ -521,7 +521,32 @@
                 "timestamp": "2024-08-01T00:00:00Z"
             }
         ]
+    },
+    {
+        "guid": "a7c3e2f1-9b4d-4e8a-8c1f-2b6d9e0f4a11",
+        "name": "Foreseerr",
+        "overview": "Requests, discovery, and a release calendar inside Jellyfin, signed in with your Jellyfin account.",
+        "description": "Runs Foreseerr as a background process inside Jellyfin and opens it at /Foreseerr with the user's Jellyfin sign-in. Connection settings, libraries, and the first administrator come from this server. Linux x64/arm64 and Windows x64 only. Third-party repository; not in the official catalog.",
+        "owner": "selmant",
+        "category": "General",
+        "imageUrl": "https://raw.githubusercontent.com/selmant/jellyfin-plugin-foreseerr/v0.19.0/Foreseerr.Jellyfin/thumb.png",
+        "versions": [
+            {
+                "version": "0.19.0.9001",
+                "targetAbi": "12.0.0.0",
+                "timestamp": "2026-12-28T18:44:36.767Z",
+                "changelog": "Foreseerr for Jellyfin 0.19.0 (Foreseerr 0.19.0) for Jellyfin 12. Back up your database and plugin configuration before updating. Release notes: https://github.com/selmant/jellyfin-plugin-foreseerr/releases/tag/v0.19.0",
+                "sourceUrl": "https://github.com/selmant/jellyfin-plugin-foreseerr/releases/download/v0.19.0/foreseerr-jellyfin-12.zip",
+                "checksum": "d4f442e764c7338810d2795d16cb615d"
+            },
+            {
+                "version": "0.19.0.9000",
+                "targetAbi": "10.11.0.0",
+                "timestamp": "2026-12-28T18:44:28.882Z",
+                "changelog": "Foreseerr for Jellyfin 0.19.0 (Foreseerr 0.19.0) for Jellyfin 10.11. Back up your database and plugin configuration before updating. Release notes: https://github.com/selmant/jellyfin-plugin-foreseerr/releases/tag/v0.19.0",
+                "sourceUrl": "https://github.com/selmant/jellyfin-plugin-foreseerr/releases/download/v0.19.0/foreseerr-jellyfin-10.11.zip",
+                "checksum": "c5277b64b1d62e20d4941a044ba737fd"
+            }
+        ]
     }
 ]
-
-

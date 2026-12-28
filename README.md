@@ -10,7 +10,7 @@ A comprehensive, curated list of verified Jellyfin plugin repositories. Add thes
 ## 🚀 Quick Start - Two Ways to Use This Repository
 
 ### **Easy Mode: One-Click Repository**
-Add this single URL to Jellyfin and get instant access to 28 curated plugins:
+Add this single URL to Jellyfin and get instant access to 30 curated plugins:
 https://raw.githubusercontent.com/cjlong45/Ultimate-List-of-Third-Party-Plugins/main/manifest.json
 
 code
@@ -21,7 +21,7 @@ code
 1. Jellyfin Dashboard → Plugins → Repositories → **+** button
 2. Name: `Ultimate Plugin Collection`
 3. URL: `https://raw.githubusercontent.com/cjlong45/Ultimate-List-of-Third-Party-Plugins/main/manifest.json`
-4. Save → Go to Catalog → Browse 28 plugins!
+4. Save → Go to Catalog → Browse 30 plugins!
 
 ### **Advanced Mode: Individual Repositories**
 Browse the list below and add specific repositories you want for maximum control and always-updated plugins.
@@ -403,6 +403,20 @@ code
 - TMDB reviews integration
 - Jellyseerr search and request
 - Multiple UI/UX improvements
+
+---
+
+### **Foreseerr for Jellyfin**
+https://selmant.github.io/jellyfin-plugin-foreseerr/manifest.json
+
+**Features:**
+- Movie and TV requests, discovery, and a release calendar inside Jellyfin
+- Automatic sign-in with the current Jellyfin account
+- Bundled Foreseerr server with builds for Jellyfin 10.11 and 12
+
+**Platforms:** Linux x64 and arm64 with glibc, Windows x64
+
+**Source:** [selmant/jellyfin-plugin-foreseerr](https://github.com/selmant/jellyfin-plugin-foreseerr)
 
 ---
 
